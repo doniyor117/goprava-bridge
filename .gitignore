@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.claude/settings.local.json
+supabase/.temp/
+supabase/.branches/
+
+.backups/
+
+# Local launcher state and private account records
+*.local
+.goprava-dev/

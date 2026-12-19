@@ -1,0 +1,22 @@
+{
+  "name": "goprava-bridge-repo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/bridge",
+    "packages/config"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=goprava-bridge",
+    "start": "npm run start --workspace=goprava-bridge",
+    "dev": "npm run dev --workspace=goprava-bridge",
+    "typecheck": "npm run typecheck --workspace=goprava-bridge",
+    "test": "node --import tsx --test apps/bridge/src/*.test.ts"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}
