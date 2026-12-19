@@ -44,3 +44,10 @@ Names only; set the values in the host's dashboard, never in Git. Full list and 
 | `TELEGRAM_BOT_DELIVERY_MODE` | | `polling` (default) or `webhook` with `TELEGRAM_WEBHOOK_SECRET` |
 
 Run one bridge per bot token, or the bot answers twice.
+
+## Keeping it awake
+
+`.github/workflows/keep-awake.yml` opens `/health` every 10 minutes so Render's free plan
+doesn't put the bridge (and its polling bot) to sleep. One service running all month fits in
+Render's 750 free instance hours. GitHub pauses scheduled workflows after 60 days with no
+repo activity; re-enable it under Actions if that happens.
